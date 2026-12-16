@@ -241,3 +241,20 @@ def hitung_statistik(data_mahasiswa):
         "persentase_lulus": persentase_lulus,
         "jumlah_grade": jumlah_grade
     }
+
+
+# FUNGSI PENCARIAN MAHASISWA
+def cari_mahasiswa(data_mahasiswa, kata_kunci):
+
+    hasil = []
+    kata_kunci = kata_kunci.lower().strip()
+
+    for mahasiswa in data_mahasiswa:
+
+        if (
+            kata_kunci in mahasiswa.nama.lower()
+            or kata_kunci == mahasiswa.grade.lower()
+        ):
+            hasil.append(mahasiswa)
+
+    return hasil    
