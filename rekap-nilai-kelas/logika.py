@@ -76,7 +76,7 @@ def tentukan_status(nilai_akhir):
 # FUNGSI CLASS MAHASISWA
 class Mahasiswa:
 
-    def _init_(self, nama, nilai, bobot):
+    def __init__(self, nama, nilai, bobot):
         self.nama = nama
         self.nilai = nilai
         self.bobot = bobot
@@ -257,4 +257,13 @@ def cari_mahasiswa(data_mahasiswa, kata_kunci):
         ):
             hasil.append(mahasiswa)
 
-    return hasil    
+    return hasil
+
+
+# CLASS MAHASISWA PRAKTIKUM
+class MahasiswaPraktikum(Mahasiswa):
+    """
+    Class turunan dari Mahasiswa.
+    Mewarisi atribut dan method dari class Mahasiswa.
+    """
+    pass
