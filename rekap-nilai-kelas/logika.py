@@ -71,3 +71,49 @@ def tentukan_status(nilai_akhir):
         return "Lulus"
 
     return "Remedial"
+
+
+# FUNGSI CLASS MAHASISWA
+class Mahasiswa:
+
+    def _init_(self, nama, nilai, bobot):
+        self.nama = nama
+        self.nilai = nilai
+        self.bobot = bobot
+        self.nilai_akhir = 0
+        self.grade = ""
+        self.status = ""
+        self.peringkat = 0
+
+    # Menghitung nilai akhir berbobot
+    def hitung_nilai_akhir(self):
+
+        total = 0
+
+        for komponen in self.nilai:
+            total += self.nilai[komponen] * self.bobot[komponen]
+
+        self.nilai_akhir = round(total / 100, 2)
+
+        return self.nilai_akhir
+
+    # Menentukan grade
+    def tentukan_grade(self):
+
+        self.grade = konversi_grade(self.nilai_akhir)
+
+        return self.grade
+
+    # Menentukan status kelulusan
+    def tentukan_status(self):
+
+        self.status = tentukan_status(self.nilai_akhir)
+
+        return self.status
+
+    # Memproses seluruh nilai mahasiswa
+    def proses_nilai(self):
+
+        self.hitung_nilai_akhir()
+        self.tentukan_grade()
+        self.tentukan_status()
