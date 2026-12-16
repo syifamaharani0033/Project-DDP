@@ -117,3 +117,23 @@ class Mahasiswa:
         self.hitung_nilai_akhir()
         self.tentukan_grade()
         self.tentukan_status()
+
+
+# FUNGSI MENAMBAHKAN MAHASISWA
+def tambah_mahasiswa(data_mahasiswa, nama, nilai, bobot):
+
+    valid, pesan = validasi_input(nama, nilai, bobot)
+
+    if not valid:
+        return False, pesan
+
+    # Membuat objek mahasiswa
+    mahasiswa = Mahasiswa(nama.strip(), nilai.copy(), bobot.copy())
+
+    # Mengolah nilai mahasiswa
+    mahasiswa.proses_nilai()
+
+    # Menyimpan objek ke dalam list
+    data_mahasiswa.append(mahasiswa)
+
+    return True, "Data mahasiswa berhasil ditambahkan."
