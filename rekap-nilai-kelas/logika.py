@@ -56,3 +56,18 @@ def konversi_grade(nilai_akhir):
         return "D"
     else:
         return "E"
+
+
+# FUNGSI PENENTUAN STATUS
+def tentukan_status(nilai_akhir):
+
+    if not isinstance(nilai_akhir, (int, float)) or isinstance(nilai_akhir, bool):
+        raise TypeError("Nilai akhir harus berupa angka.")
+
+    if not 0 <= nilai_akhir <= 100:
+        raise ValueError("Nilai akhir harus berada pada rentang 0-100.")
+
+    if nilai_akhir >= 65:
+        return "Lulus"
+
+    return "Remedial"
