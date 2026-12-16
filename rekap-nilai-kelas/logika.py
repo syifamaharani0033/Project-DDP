@@ -137,3 +137,107 @@ def tambah_mahasiswa(data_mahasiswa, nama, nilai, bobot):
     data_mahasiswa.append(mahasiswa)
 
     return True, "Data mahasiswa berhasil ditambahkan."
+
+
+# FUNGSI MERGE SORT REKURSIF
+
+def merge_sort(data_mahasiswa):
+
+    # Kondisi dasar rekursi:
+    # Jika data hanya 0 atau 1, tidak perlu diurutkan.
+    if len(data_mahasiswa) <= 1:
+        return data_mahasiswa.copy()
+
+    # Membagi data menjadi dua bagian
+    tengah = len(data_mahasiswa) // 2
+
+    bagian_kiri = merge_sort(data_mahasiswa[:tengah])
+    bagian_kanan = merge_sort(data_mahasiswa[tengah:])
+
+    # Menggabungkan dua bagian yang sudah terurut
+    hasil = []
+
+    i = 0
+    j = 0
+
+    while i < len(bagian_kiri) and j < len(bagian_kanan):
+
+        if bagian_kiri[i].nilai_akhir >= bagian_kanan[j].nilai_akhir:
+            hasil.append(bagian_kiri[i])
+            i += 1
+        else:
+            hasil.append(bagian_kanan[j])
+            j += 1
+
+    # Memasukkan sisa data bagian kiri
+    hasil.extend(bagian_kiri[i:])
+
+    # Memasukkan sisa data bagian kanan
+    hasil.extend(bagian_kanan[j:])
+
+    return hasil
+
+
+# Fungsi mengurutkan peringkat mahasiswa
+def urutkan_peringkat(data_mahasiswa):
+
+    hasil_urut = merge_sort(data_mahasiswa)
+
+    # Memberikan nomor peringkat
+    for nomor, mahasiswa in enumerate(hasil_urut, start=1):
+        mahasiswa.peringkat = nomor
+
+    return hasil_urut
+
+
+# FUNGSI STATISTIK KELAS
+def hitung_statistik(data_mahasiswa):
+
+    if not data_mahasiswa:
+        return {}
+
+    total_nilai = 0
+    nilai_tertinggi = data_mahasiswa[0].nilai_akhir
+    nilai_terendah = data_mahasiswa[0].nilai_akhir
+    jumlah_lulus = 0
+
+    jumlah_grade = {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0
+    }
+
+    for mahasiswa in data_mahasiswa:
+
+        total_nilai += mahasiswa.nilai_akhir
+
+        if mahasiswa.nilai_akhir > nilai_tertinggi:
+            nilai_tertinggi = mahasiswa.nilai_akhir
+
+        if mahasiswa.nilai_akhir < nilai_terendah:
+            nilai_terendah = mahasiswa.nilai_akhir
+
+        if mahasiswa.status == "Lulus":
+            jumlah_lulus += 1
+
+        jumlah_grade[mahasiswa.grade] += 1
+
+    total_mahasiswa = len(data_mahasiswa)
+
+    rata_rata = round(total_nilai / total_mahasiswa, 2)
+
+    persentase_lulus = round(
+        jumlah_lulus / total_mahasiswa * 100, 2
+    )
+
+    return {
+        "total_mahasiswa": total_mahasiswa,
+        "rata_rata": rata_rata,
+        "nilai_tertinggi": nilai_tertinggi,
+        "nilai_terendah": nilai_terendah,
+        "jumlah_lulus": jumlah_lulus,
+        "persentase_lulus": persentase_lulus,
+        "jumlah_grade": jumlah_grade
+    }
