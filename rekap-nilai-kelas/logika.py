@@ -119,13 +119,18 @@ class Mahasiswa:
         self.tentukan_status()
 
 
-# FUNGSI MENAMBAHKAN MAHASISWA
+# 5. FUNGSI MENAMBAHKAN MAHASISWA
 def tambah_mahasiswa(data_mahasiswa, nama, nilai, bobot):
 
     valid, pesan = validasi_input(nama, nilai, bobot)
 
     if not valid:
         return False, pesan
+
+    # Memeriksa apakah nama mahasiswa sudah terdaftar
+    for mahasiswa in data_mahasiswa:
+        if mahasiswa.nama.strip().lower() == nama.strip().lower():
+            return False, "Nama mahasiswa sudah terdaftar."
 
     # Membuat objek mahasiswa
     mahasiswa = Mahasiswa(nama.strip(), nilai.copy(), bobot.copy())

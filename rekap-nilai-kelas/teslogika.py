@@ -135,3 +135,35 @@ for nama_kasus, nama, nilai, bobot in kasus_uji:
         assert valid == False
 
 print("Semua pengujian validasi berhasil!")
+
+
+print("\n=== TES NAMA MAHASISWA DUPLIKAT ===")
+
+data_uji_duplikat = []
+
+# Menambahkan mahasiswa pertama
+berhasil, pesan = tambah_mahasiswa(
+    data_uji_duplikat,
+    "Syifa",
+    {"Tugas": 90, "UTS": 85, "UAS": 95},
+    bobot
+)
+
+print("Input pertama:", pesan)
+assert berhasil == True
+
+# Mencoba menambahkan nama yang sama
+berhasil, pesan = tambah_mahasiswa(
+    data_uji_duplikat,
+    "Syifa",
+    {"Tugas": 90, "UTS": 85, "UAS": 95},
+    bobot
+)
+
+print("Input kedua:", pesan)
+assert berhasil == False
+
+# Memastikan jumlah data tetap satu
+assert len(data_uji_duplikat) == 1
+
+print("Pengujian nama duplikat berhasil!")
