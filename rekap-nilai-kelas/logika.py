@@ -119,7 +119,7 @@ class Mahasiswa:
         self.tentukan_status()
 
 
-# 5. FUNGSI MENAMBAHKAN MAHASISWA
+# FUNGSI MENAMBAHKAN MAHASISWA
 def tambah_mahasiswa(data_mahasiswa, nama, nilai, bobot):
 
     valid, pesan = validasi_input(nama, nilai, bobot)
