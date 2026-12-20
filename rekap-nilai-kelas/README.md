@@ -29,29 +29,11 @@ Aplikasi online: https://project-uas-ddp-tugas-akhir-qzeemmjyz7geumulruzxc2.stre
 ## Struktur Folder
 ```
 rekap-nilai-kelas/
-├── app.py            # antarmuka Streamlit
-├── logika.py         # validasi, perhitungan, class, Merge Sort, pencarian
-├── teslogika.py      # pengujian logika
-├── requirements.txt  # dependensi
-└── README.md         # dokumentasi
-```
-
-## Instalasi
-Buka terminal di folder `rekap-nilai-kelas`, lalu jalankan:
-```
-py -m pip install -r requirements.txt
-```
-Di Linux/macOS gunakan `python3` sebagai pengganti `py`.
-
-## Menjalankan Aplikasi
-```
-py -m streamlit run app.py
-```
-Buka alamat yang muncul di terminal (biasanya http://localhost:8501).
-
-Menjalankan tes logika:
-```
-py teslogika.py
+  app.py            # antarmuka Streamlit
+  logika.py         # validasi, perhitungan, class, Merge Sort, pencarian
+  teslogika.py      # pengujian logika
+  requirements.txt  # dependensi
+  README.md         # dokumentasi
 ```
 
 ## Cara Penggunaan
