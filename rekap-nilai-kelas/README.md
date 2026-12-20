@@ -47,3 +47,7 @@ rekap-nilai-kelas/
 - Pencarian dengan huruf grade (misalnya "A") juga menampilkan nama yang mengandung huruf tersebut.
 - Kata kunci berisi spasi saja menampilkan semua data.
 - Nilai desimal pada form dibulatkan menjadi bilangan bulat tanpa pemberitahuan.
+
+## 🎥 Video Demonstrasi Project
+Berikut merupakan video demonstrasi penggunaan aplikasi.
+[▶️ Tonton Video Demonstrasi](https://github.com/syifamaharani0033/Project-DDP/blob/main/ujicobaapp.mp4)
