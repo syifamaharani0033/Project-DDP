@@ -50,12 +50,19 @@ rekap-nilai-kelas/
 
 ## Penggunaan Asisten AI
 **AI yang Digunakan:**
-1. **Syifa** memakai ChatGPT (OpenAI)
+1. **Syifa:** memakai ChatGPT (OpenAI)
    Digunakan sebagai alat bantu dalam proses pengembangan aplikasi Rekap Nilai Kelas, meliputi:
    - Membantu penyusunan algoritma, flowchart, dan pseudocode.
    - Membantu memahami fungsi serta logika kode Python.
    - Membantu proses debugging dan identifikasi kesalahan program.
-2. **Akmal Al Mauladi** memakai Claude (Anthropic) untuk memahami kode, menyusun skenario dan dokumentasi pengujian, menyusun README dan slide, serta membantu langkah Git.
+2. **Yuga:** memakai  ChatGPT (OpenAI)
+Digunakan sebagai alat bantu dalam proses pengembangan antarmuka dan deployment aplikasi Rekap Nilai Kelas, meliputi:
+   - Membantu menyusun dan mengembangkan kode program pada file app.py.
+   - Membantu merancang tampilan antarmuka aplikasi agar mudah digunakan.
+   - Membantu proses debugging dan memperbaiki kesalahan pada kode program.
+   - Membantu proses penggunaan GitHub sebagai repositori proyek.
+   - Membantu memahami dan menyelesaikan kendala dalam proses deployment aplikasi ke Streamlit Cloud.
+2. **Akmal:** memakai Claude (Anthropic) untuk memahami kode, menyusun skenario dan dokumentasi pengujian, menyusun README dan slide, serta membantu langkah Git.
 
 ## 🎥 Video Demonstrasi Project
 Berikut merupakan video demonstrasi penggunaan aplikasi.
