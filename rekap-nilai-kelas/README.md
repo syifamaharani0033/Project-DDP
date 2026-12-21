@@ -49,7 +49,13 @@ rekap-nilai-kelas/
 - Nilai desimal pada form dibulatkan menjadi bilangan bulat tanpa pemberitahuan.
 
 ## Penggunaan Asisten AI
-- **Akmal Al Mauladi (Penguji dan Dokumentasi):** memakai Claude (Anthropic) untuk memahami kode, menyusun skenario dan dokumentasi pengujian, menyusun README dan slide, serta membantu langkah Git.
+**AI yang Digunakan:**
+1. **Syifa** memakai ChatGPT (OpenAI)
+   Digunakan sebagai alat bantu dalam proses pengembangan aplikasi Rekap Nilai Kelas, meliputi:
+   - Membantu penyusunan algoritma, flowchart, dan pseudocode.
+   - Membantu memahami fungsi serta logika kode Python.
+   - Membantu proses debugging dan identifikasi kesalahan program.
+2. **Akmal Al Mauladi** memakai Claude (Anthropic) untuk memahami kode, menyusun skenario dan dokumentasi pengujian, menyusun README dan slide, serta membantu langkah Git.
 
 ## 🎥 Video Demonstrasi Project
 Berikut merupakan video demonstrasi penggunaan aplikasi.
