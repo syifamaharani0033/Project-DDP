@@ -49,7 +49,7 @@ rekap-nilai-kelas/
 - Nilai desimal pada form dibulatkan menjadi bilangan bulat tanpa pemberitahuan.
 
 ## Penggunaan Asisten AI
-- **Akmal Al Mauladi (Penguji dan Dokumentasi):** memakai Claude (Anthropic) untuk memahami kode, menyusun skenario dan dokumentasi pengujian, menyusun README dan slide, serta membantu langkah Git. AI tidak dipakai untuk menulis atau mengubah `app.py` dan `logika.py`. Uji manual dan commit dikerjakan sendiri.
+- **Akmal Al Mauladi (Penguji dan Dokumentasi):** memakai Claude (Anthropic) untuk memahami kode, menyusun skenario dan dokumentasi pengujian, menyusun README dan slide, serta membantu langkah Git.
 
 ## 🎥 Video Demonstrasi Project
 Berikut merupakan video demonstrasi penggunaan aplikasi.
